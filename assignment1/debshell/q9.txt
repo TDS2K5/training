@@ -1,0 +1,39 @@
+ls - lists folder contents
+
+eg : 
+└> ls
+ q1.txt   q2.txt   q3.txt   q4.txt   q5.txt   q6.txt   q7.txt   q8.txt   q9.txt
+
+
+rm - removes file
+rm <filename>
+
+
+cat - prints file contents
+eg:
+cat q1.txt
+
+
+rmdir - removes directory
+eg :
+eg : rmdir debshell/
+
+
+cd - change directory 
+eg :
+cd ~/Training/debshell/
+
+
+df - display storage usage
+df -h
+└> df -h
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.6G  3.5M  1.6G   1% /run
+efivarfs        192K   31K  157K  17% /sys/firmware/efi/efivars
+/dev/nvme0n1p3  460G   39G  398G   9% /
+tmpfs           7.8G  181M  7.6G   3% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/nvme0n1p1 1020M  518M  503M  51% /boot/efi
+/dev/nvme0n1p2  4.0G  3.2G  897M  79% /recovery
+tmpfs           7.8G     0  7.8G   0% /run/qemu
+tmpfs           1.6G  292K  1.6G   1% /run/user/1000

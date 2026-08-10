@@ -1,0 +1,13 @@
+#start a service : 
+sudo systemctl start <servicename>
+
+eg:
+sudo systemctl start libvirtd
+
+
+
+#stop a service 
+sudo systemctl stop <servicename>
+
+eg :
+sudo systemctl stop libvirtd

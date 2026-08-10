@@ -1,0 +1,100 @@
+Aug 10 12:26:20 pop-os warp-svc[862]: 2026-08-10T06:56:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.52µs time.idle=5.22µs
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.655Z DEBUG batch_request{name="crash_report" reg_id=Some(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))}: actor_api::persistence_manager: close time.busy=1.94µs time.idle=4.05µs
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.655Z  INFO api_request{request_id=2d982827-8c4d-453e-9e6f-0597d34c28fc request=crash_report}: actor_api::handler: Spawning request session_ctx=Some(Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal })
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.955Z ERROR api_request{request_id=2d982827-8c4d-453e-9e6f-0597d34c28fc request=crash_report}: warp_api_client::client::wdapi: Failed API Request endpoint=CrashReport(CrashReport { event_id: 87ea03db-fbca-4427-aeb8-b89bc352d94b, platform: "linux", source: Gui, session_ctx: Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal }, panic_message: None, os_version: Some("7.0.11"), os_version_extra: Some("-76070011-generic") }) err=ApiFailure { code: 429, headers: RedactedHeaders { headers: "<redacted>" }, errors: ApiErrors { errors: [ApiError { code: 429, message: "Too Many Requests", other: {} }], other: {"success": Bool(false), "result": Null, "messages": Array []} } }
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.955Z DEBUG api_request{request_id=2d982827-8c4d-453e-9e6f-0597d34c28fc request=crash_report}: warp_api_client::client: Request rate limited num_times_rate_limited=1
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.955Z  INFO api_request{request_id=2d982827-8c4d-453e-9e6f-0597d34c28fc request=crash_report}: actor_api::handler: Request completed in 299ms result=Err(MaxRateLimitAttemptsReached(0)) rate_limit_status=RateLimitStatus { is_rate_limited: true, active_until: None, num_times_rate_limited: 1 }
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.955Z  INFO api_request{request_id=2d982827-8c4d-453e-9e6f-0597d34c28fc request=crash_report}: actor_api::handler: close time.busy=1.18ms time.idle=299ms
+Aug 10 12:27:05 pop-os warp-svc[862]: 2026-08-10T06:57:05.955Z  WARN crash_reporting::handler: Failed to send all crash reports err=Request will not be processed as it has reached the max number of rate limit attempts of 0
+Aug 10 12:27:20 pop-os warp-svc[862]: 2026-08-10T06:57:20.643Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Unauthenticated
+Aug 10 12:27:20 pop-os warp-svc[862]: 2026-08-10T06:57:20.643Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Registration(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))
+Aug 10 12:28:05 pop-os warp-svc[862]: 2026-08-10T06:58:05.647Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:28:05 pop-os warp-svc[862]: 2026-08-10T06:58:05.647Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:28:05 pop-os warp-svc[862]: 2026-08-10T06:58:05.647Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=108µs time.idle=42.2µs
+Aug 10 12:28:20 pop-os warp-svc[862]: 2026-08-10T06:58:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=3.06µs time.idle=5.32µs
+Aug 10 12:29:22 pop-os cosmic-launcher[230531]: error loading system dark theme
+Aug 10 12:29:22 pop-os cosmic-launcher[230552]: error loading system dark theme
+Aug 10 12:29:55 pop-os cosmic-launcher[231239]: error loading system dark theme
+Aug 10 12:30:05 pop-os warp-svc[862]: 2026-08-10T07:00:05.646Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:30:05 pop-os warp-svc[862]: 2026-08-10T07:00:05.646Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:30:05 pop-os warp-svc[862]: 2026-08-10T07:00:05.646Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=114µs time.idle=43.1µs
+Aug 10 12:30:20 pop-os warp-svc[862]: 2026-08-10T07:00:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.48µs time.idle=5.46µs
+Aug 10 12:30:51 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:45278 => 13.33.45.27:80); no associated peer node
+Aug 10 12:30:57 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:45278 => 13.33.45.27:80); no associated peer node
+Aug 10 12:31:03 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:45278 => 13.33.45.27:80); no associated peer node
+Aug 10 12:31:04 pop-os cosmic-launcher[232775]: error loading system dark theme
+Aug 10 12:31:11 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:45278 => 13.33.45.27:80); no associated peer node
+Aug 10 12:31:22 pop-os cosmic-launcher[233142]: error loading system dark theme
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.646Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.646Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.646Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=105µs time.idle=41.8µs
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.655Z DEBUG batch_request{name="crash_report" reg_id=Some(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))}: actor_api::persistence_manager: close time.busy=2.19µs time.idle=4.12µs
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.655Z  INFO api_request{request_id=99c5d08e-88b6-4ce3-8f91-8cad5cd63406 request=crash_report}: actor_api::handler: Spawning request session_ctx=Some(Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal })
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.896Z ERROR api_request{request_id=99c5d08e-88b6-4ce3-8f91-8cad5cd63406 request=crash_report}: warp_api_client::client::wdapi: Failed API Request endpoint=CrashReport(CrashReport { event_id: 87ea03db-fbca-4427-aeb8-b89bc352d94b, platform: "linux", source: Gui, session_ctx: Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal }, panic_message: None, os_version: Some("7.0.11"), os_version_extra: Some("-76070011-generic") }) err=ApiFailure { code: 429, headers: RedactedHeaders { headers: "<redacted>" }, errors: ApiErrors { errors: [ApiError { code: 429, message: "Too Many Requests", other: {} }], other: {"result": Null, "messages": Array [], "success": Bool(false)} } }
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.896Z DEBUG api_request{request_id=99c5d08e-88b6-4ce3-8f91-8cad5cd63406 request=crash_report}: warp_api_client::client: Request rate limited num_times_rate_limited=1
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.897Z  INFO api_request{request_id=99c5d08e-88b6-4ce3-8f91-8cad5cd63406 request=crash_report}: actor_api::handler: Request completed in 241ms result=Err(MaxRateLimitAttemptsReached(0)) rate_limit_status=RateLimitStatus { is_rate_limited: true, active_until: None, num_times_rate_limited: 1 }
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.897Z  INFO api_request{request_id=99c5d08e-88b6-4ce3-8f91-8cad5cd63406 request=crash_report}: actor_api::handler: close time.busy=1.07ms time.idle=241ms
+Aug 10 12:32:05 pop-os warp-svc[862]: 2026-08-10T07:02:05.897Z  WARN crash_reporting::handler: Failed to send all crash reports err=Request will not be processed as it has reached the max number of rate limit attempts of 0
+Aug 10 12:32:20 pop-os warp-svc[862]: 2026-08-10T07:02:20.643Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Unauthenticated
+Aug 10 12:32:20 pop-os warp-svc[862]: 2026-08-10T07:02:20.643Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Registration(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))
+Aug 10 12:32:20 pop-os warp-svc[862]: 2026-08-10T07:02:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.70µs time.idle=4.48µs
+Aug 10 12:32:46 pop-os cosmic-launcher[234913]: error loading system dark theme
+Aug 10 12:34:05 pop-os warp-svc[862]: 2026-08-10T07:04:05.647Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:34:05 pop-os warp-svc[862]: 2026-08-10T07:04:05.647Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:34:05 pop-os warp-svc[862]: 2026-08-10T07:04:05.647Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=93.2µs time.idle=36.8µs
+Aug 10 12:34:20 pop-os warp-svc[862]: 2026-08-10T07:04:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.50µs time.idle=5.34µs
+Aug 10 12:35:51 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:55010 => 108.157.238.113:80); no associated peer node
+Aug 10 12:35:57 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:55010 => 108.157.238.113:80); no associated peer node
+Aug 10 12:36:03 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:55010 => 108.157.238.113:80); no associated peer node
+Aug 10 12:36:05 pop-os warp-svc[862]: 2026-08-10T07:06:05.647Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:36:05 pop-os warp-svc[862]: 2026-08-10T07:06:05.647Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:36:05 pop-os warp-svc[862]: 2026-08-10T07:06:05.647Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=108µs time.idle=39.5µs
+Aug 10 12:36:11 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:55010 => 108.157.238.113:80); no associated peer node
+Aug 10 12:36:20 pop-os warp-svc[862]: 2026-08-10T07:06:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.46µs time.idle=20.5µs
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.654Z DEBUG batch_request{name="crash_report" reg_id=Some(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))}: actor_api::persistence_manager: close time.busy=1.99µs time.idle=5.06µs
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.654Z  INFO api_request{request_id=918ac1a8-bd06-4553-953c-f0fcfa75797d request=crash_report}: actor_api::handler: Spawning request session_ctx=Some(Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal })
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.831Z ERROR api_request{request_id=918ac1a8-bd06-4553-953c-f0fcfa75797d request=crash_report}: warp_api_client::client::wdapi: Failed API Request endpoint=CrashReport(CrashReport { event_id: f338878e-20c9-465a-a95c-2ba905d73796, platform: "linux", source: Gui, session_ctx: Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal }, panic_message: None, os_version: Some("7.0.11"), os_version_extra: Some("-76070011-generic") }) err=ApiFailure { code: 429, headers: RedactedHeaders { headers: "<redacted>" }, errors: ApiErrors { errors: [ApiError { code: 429, message: "Too Many Requests", other: {} }], other: {"success": Bool(false), "result": Null, "messages": Array []} } }
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.831Z DEBUG api_request{request_id=918ac1a8-bd06-4553-953c-f0fcfa75797d request=crash_report}: warp_api_client::client: Request rate limited num_times_rate_limited=1
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.831Z  INFO api_request{request_id=918ac1a8-bd06-4553-953c-f0fcfa75797d request=crash_report}: actor_api::handler: Request completed in 176ms result=Err(MaxRateLimitAttemptsReached(0)) rate_limit_status=RateLimitStatus { is_rate_limited: true, active_until: None, num_times_rate_limited: 1 }
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.831Z  INFO api_request{request_id=918ac1a8-bd06-4553-953c-f0fcfa75797d request=crash_report}: actor_api::handler: close time.busy=1.16ms time.idle=176ms
+Aug 10 12:37:05 pop-os warp-svc[862]: 2026-08-10T07:07:05.831Z  WARN crash_reporting::handler: Failed to send all crash reports err=Request will not be processed as it has reached the max number of rate limit attempts of 0
+Aug 10 12:37:20 pop-os warp-svc[862]: 2026-08-10T07:07:20.643Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Unauthenticated
+Aug 10 12:37:20 pop-os warp-svc[862]: 2026-08-10T07:07:20.643Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Registration(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))
+Aug 10 12:38:05 pop-os warp-svc[862]: 2026-08-10T07:08:05.646Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:38:05 pop-os warp-svc[862]: 2026-08-10T07:08:05.646Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:38:05 pop-os warp-svc[862]: 2026-08-10T07:08:05.646Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=105µs time.idle=56.5µs
+Aug 10 12:38:20 pop-os warp-svc[862]: 2026-08-10T07:08:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.60µs time.idle=5.33µs
+Aug 10 12:38:34 pop-os systemd[2535]: app-codium-220595.scope: Consumed 10.893s CPU time.
+Aug 10 12:38:36 pop-os cosmic-launcher[242436]: error loading system dark theme
+Aug 10 12:38:39 pop-os systemd[2535]: Started app-cosmic-codium-242541.scope - Application launched by COSMIC.
+Aug 10 12:38:40 pop-os systemd[2535]: Started app-codium-242541.scope.
+Aug 10 12:38:42 pop-os gnome-keyring-daemon[2557]: asked to register item /org/freedesktop/secrets/collection/login/5, but it's already registered
+Aug 10 12:38:42 pop-os gnome-keyring-d[2557]: asked to register item /org/freedesktop/secrets/collection/login/5, but it's already registered
+Aug 10 12:39:32 pop-os systemd[2535]: Started app-codium-244229.scope.
+Aug 10 12:40:05 pop-os warp-svc[862]: 2026-08-10T07:10:05.646Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:40:05 pop-os warp-svc[862]: 2026-08-10T07:10:05.646Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:40:05 pop-os warp-svc[862]: 2026-08-10T07:10:05.646Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=86.6µs time.idle=38.1µs
+Aug 10 12:40:20 pop-os warp-svc[862]: 2026-08-10T07:10:20.683Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.65µs time.idle=5.48µs
+Aug 10 12:40:51 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:33220 => 18.161.125.29:80); no associated peer node
+Aug 10 12:40:57 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:33220 => 18.161.125.29:80); no associated peer node
+Aug 10 12:41:03 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:33220 => 18.161.125.29:80); no associated peer node
+Aug 10 12:41:11 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:33220 => 18.161.125.29:80); no associated peer node
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.647Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.647Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.647Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=152µs time.idle=44.8µs
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.655Z DEBUG batch_request{name="crash_report" reg_id=Some(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))}: actor_api::persistence_manager: close time.busy=1.90µs time.idle=4.69µs
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.655Z  INFO api_request{request_id=3f636243-757a-4550-8b9c-0032901d2e5f request=crash_report}: actor_api::handler: Spawning request session_ctx=Some(Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal })
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.867Z ERROR api_request{request_id=3f636243-757a-4550-8b9c-0032901d2e5f request=crash_report}: warp_api_client::client::wdapi: Failed API Request endpoint=CrashReport(CrashReport { event_id: 87ea03db-fbca-4427-aeb8-b89bc352d94b, platform: "linux", source: Gui, session_ctx: Consumer { reg_id: "40bab271-e6a1-408c-8124-b4e597257e79", compliance: Normal }, panic_message: None, os_version: Some("7.0.11"), os_version_extra: Some("-76070011-generic") }) err=ApiFailure { code: 429, headers: RedactedHeaders { headers: "<redacted>" }, errors: ApiErrors { errors: [ApiError { code: 429, message: "Too Many Requests", other: {} }], other: {"success": Bool(false), "result": Null, "messages": Array []} } }
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.867Z DEBUG api_request{request_id=3f636243-757a-4550-8b9c-0032901d2e5f request=crash_report}: warp_api_client::client: Request rate limited num_times_rate_limited=1
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.867Z  INFO api_request{request_id=3f636243-757a-4550-8b9c-0032901d2e5f request=crash_report}: actor_api::handler: Request completed in 211ms result=Err(MaxRateLimitAttemptsReached(0)) rate_limit_status=RateLimitStatus { is_rate_limited: true, active_until: None, num_times_rate_limited: 1 }
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.867Z  INFO api_request{request_id=3f636243-757a-4550-8b9c-0032901d2e5f request=crash_report}: actor_api::handler: close time.busy=1.16ms time.idle=211ms
+Aug 10 12:42:05 pop-os warp-svc[862]: 2026-08-10T07:12:05.867Z  WARN crash_reporting::handler: Failed to send all crash reports err=Request will not be processed as it has reached the max number of rate limit attempts of 0
+Aug 10 12:42:20 pop-os warp-svc[862]: 2026-08-10T07:12:20.644Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Unauthenticated
+Aug 10 12:42:20 pop-os warp-svc[862]: 2026-08-10T07:12:20.644Z DEBUG actor_api::persistence_manager: Extracted 0 persisted requests. namespace=Registration(Consumer("40bab271-e6a1-408c-8124-b4e597257e79"))
+Aug 10 12:42:20 pop-os warp-svc[862]: 2026-08-10T07:12:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.75µs time.idle=5.40µs
+Aug 10 12:44:05 pop-os warp-svc[862]: 2026-08-10T07:14:05.647Z DEBUG upload_stats{context="timer"}: actor_statistics::handler: Starting to upload stats
+Aug 10 12:44:05 pop-os warp-svc[862]: 2026-08-10T07:14:05.647Z  WARN upload_stats{context="timer"}: actor_statistics::handler: Skipped uploading aggregate stats because registration was none!
+Aug 10 12:44:05 pop-os warp-svc[862]: 2026-08-10T07:14:05.647Z  INFO upload_stats{context="timer"}: actor_statistics::handler: close time.busy=127µs time.idle=49.3µs
+Aug 10 12:44:20 pop-os warp-svc[862]: 2026-08-10T07:14:20.682Z DEBUG collect_device_state: actor_device_state::collector: close time.busy=2.70µs time.idle=4.50µs
+Aug 10 12:45:51 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:55442 => 13.33.45.83:80); no associated peer node
+Aug 10 12:45:57 pop-os tailscaled[1134]: open-conn-track: timeout opening (TCP 100.127.153.16:55442 => 13.33.45.83:80); no associated peer node

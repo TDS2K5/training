@@ -1,0 +1,4 @@
+touch new.txt
+
+#gives full read, write, execute permission to file
+chmod 777 new.txt

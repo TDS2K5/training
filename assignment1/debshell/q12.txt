@@ -1,0 +1,17 @@
+#monitor cpu/memory usage of processes
+
+top 
+
+
+11:12:19 up  1:30,  1 user,  load average: 0.64, 0.58, 0.60
+Tasks: 345 total,   1 running, 339 sleeping,   3 stopped,   2 zombie
+%Cpu(s):  1.6 us,  0.9 sy,  1.0 ni, 94.6 id,  1.9 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15814.0 total,   4463.5 free,   7036.8 used,   6494.5 buff/cache
+MiB Swap:  19909.5 total,  19909.5 free,      0.0 used.   8777.2 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   2630 epic      17  -3 2082632 174744 124352 S   8.3   1.1   2:25.78 cosmic-comp
+  62127 epic      17  -3 2110840 260356 177776 S   8.0   1.6   0:29.84 cosmic-term
+  12283 epic      32  12 1448.1g 335572 145872 S   7.3   2.1   6:33.62 youtube-music
+     37 root      20   0       0      0      0 S   0.7   0.0   0:04.61 ksoftirqd/3
+    798 root      32  12  146176  45432  15784 S   0.7   0.3   0:17.24 python

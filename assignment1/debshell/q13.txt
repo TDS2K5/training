@@ -1,0 +1,5 @@
+ tar -xvf archive.tar
+
+ -x extracts files
+ -v verbose
+ -f .tar filename

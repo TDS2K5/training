@@ -1,0 +1,3 @@
+cp -r <source> <destination>
+
+# -r copy directories recursively

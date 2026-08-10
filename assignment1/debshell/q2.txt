@@ -1,0 +1,9 @@
+#grep  searches for PATTERNS in each FILE. 
+
+syntax : 
+grep "<pattern>"
+
+eg :
+#searches for the string "scp" within the pass.txt file
+cat pass.txt| grep "scp"
+
