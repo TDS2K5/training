@@ -1,0 +1,57 @@
+﻿Debian Shell commands : 
+
+
+1. Shell command for transferring files to your local machine from a remote machine ,give an example .
+2. How to search a string within a file , give an example . 
+3. Create a new file, and show an example of how to modify a file’s read, write, and execute permissions.
+4. What is the command used to install new debian packages ?
+5. How do you copy or duplicate an entire dictionary which has files or sub directory in it ?  
+6. Which command is used to display the last ten lines of a file ?
+7. Using terminal commands, do the following:
+- Create one more user, named "epic" with a home directory
+- Set password "fluffyplanet" to the user "epic"
+- Add "epic" to the group "sudo"
+
+
+8. Debian command to get the  private IP address of your machine .
+9. Explain what each of the following commands does and give an example on how to use it:
+ls
+rm
+cat
+cp
+rmdir
+cd
+df
+
+
+10. How to start or stop a service?
+11. Command to check the disk space?
+12. Command to monitor the cpu/memory usage of processes?
+13.  Command to extract the contents from archive.tar.
+
+
+
+
+
+
+
+
+
+
+Assignment : 
+
+
+1. Write a bash script which will take 2 command line arguments as inputs, namely source file, and destination file.( This is for log file processing and pass the log file as a source file ). The script should copy all lines with errors from the source file to the destination file. 
+2. Write a bash script which will check if user “ira-daemon” exists in the system. If the user already exists, the script should print that the user already exists. Else it should create the user with some password. This should be a daemon user to be used to run services and one should not be able to login to the system as the user.
+3. Write a bash script which takes 2 command line arguments (file names) as inputs. Use the first argument (filename) and create a new file, and  with the second argument (file name)check if that file exists ,if it exists print the message and delete it.
+4. Write a script to print  the number of files or folders present within a directory.
+5. Write a script to find and delete all log files ( *.log )  older than 7 days, take a folder location as an input from the user .
+6. Command to check the disk space?
+7. Command to monitor the cpu/memory usage of processes?
+8. Create a script that transfers a file securely to a remote server using SCP. The script should prompt the user for the file and the destination server details.
+9. Write a shell script that adds an extension ".old" to all the files in a directory.
+10. Write a bash script which takes 3 command line arguments:
+   1. Absolute path to a text file with any text.
+   2. Word to look for in the file.
+   3. Replacement word.
+        The script should replace all occurrences of the original word with the replacement word.

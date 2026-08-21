@@ -1,0 +1,197 @@
+1. Shell command for transferring files to your local machine from a remote machine ,give an example .
+scp — OpenSSH secure file copy
+
+Syntax : 
+ scp -P username@ip:filename .
+
+Eg :
+ scp -P 2220 bandit13@bandit.labs.overthewire.org:sshkey.private .
+
+
+2.How to search a string within a file , give an example . 
+#grep  searches for PATTERNS in each FILE. 
+
+syntax : 
+grep "<pattern>"
+
+eg :
+#searches for the string "scp" within the pass.txt file
+cat pass.txt| grep "scp"
+
+
+
+3. Create a new file, and show an example of how to modify a file’s read, write, and execute permissions.
+touch new.txt
+
+#gives full read, write, execute permission to file
+chmod 777 new.txt
+
+
+4. What is the command used to install new debian packages ?
+apt 
+
+
+5. How do you copy or duplicate an entire dictionary which has files or sub directory in it ?  
+cp -r <source> <destination>
+
+
+6. Which command is used to display the last ten lines of a file ?
+tail - output the last part of files
+
+eg : 
+└> man tail | tail
+       This is free software: you are free to change and redistribute it.  There is  NO  WAR‐
+       RANTY, to the extent permitted by law.
+
+SEE ALSO
+       head(1)
+
+       Full documentation <https://www.gnu.org/software/coreutils/tail>
+       or available locally via: info '(coreutils) tail invocation'
+
+GNU coreutils 9.4                        January 2026                                 TAIL(1)
+
+
+7. Using terminal commands, do the following:
+- Create one more user, named "epic" with a home directory
+- Set password "fluffyplanet" to the user "epic"
+- Add "epic" to the group "sudo"
+
+> sudo adduser epi
+info: Adding user `epi' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `epi' (1001) ...
+info: Adding new user `epi' (1001) with group `epi (1001)' ...
+info: Creating home directory `/home/epi' ...
+info: Copying files from `/etc/skel' ...
+New password:
+Retype new password:
+passwd: password updated successfully
+Changing the user information for epi
+Enter the new value, or press ENTER for the default
+	Full Name []:
+	Room Number []:
+	Work Phone []:
+	Home Phone []:
+	Other []:
+Is the information correct? [Y/n] y
+info: Adding new user `epi' to supplemental / extra groups `users' ...
+info: Adding user `epi' to group `users' ...
+
+
+#to add epi to sudo group
+└> sudo usermod -aG sudo epi
+
+8. Debian command to get the  private IP address of your machine .
+└> hostname -I
+172.18.0.142 192.168.122.1 100.127.153.16 fd7a:115c:a1e0::8d01:99c3
+
+
+9. Explain what each of the following commands does and give an example on how to use it:
+ls
+rm
+cat
+cp
+rmdir
+cd
+df
+
+ls - lists folder contents
+
+eg : 
+└> ls
+ q1.txt   q2.txt   q3.txt   q4.txt   q5.txt   q6.txt   q7.txt   q8.txt   q9.txt
+
+
+rm - removes file
+rm <filename>
+
+
+cat - prints file contents
+eg:
+cat q1.txt
+
+
+rmdir - removes directory
+eg :
+eg : rmdir debshell/
+
+
+cd - change directory 
+eg :
+cd ~/Training/debshell/
+
+
+df - display storage usage
+df -h
+└> df -h
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.6G  3.5M  1.6G   1% /run
+efivarfs        192K   31K  157K  17% /sys/firmware/efi/efivars
+/dev/nvme0n1p3  460G   39G  398G   9% /
+tmpfs           7.8G  181M  7.6G   3% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/nvme0n1p1 1020M  518M  503M  51% /boot/efi
+/dev/nvme0n1p2  4.0G  3.2G  897M  79% /recovery
+tmpfs           7.8G     0  7.8G   0% /run/qemu
+tmpfs           1.6G  292K  1.6G   1% /run/user/1000
+
+10. How to start or stop a service?
+#start a service : 
+sudo systemctl start <servicename>
+
+eg:
+sudo systemctl start libvirtd
+
+
+
+#stop a service 
+sudo systemctl stop <servicename>
+
+eg :
+sudo systemctl stop libvirtd
+
+
+
+11. Command to check the disk space?
+#check disk space
+
+└> df -h
+
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           1.6G  3.6M  1.6G   1% /run
+efivarfs        192K   31K  157K  17% /sys/firmware/efi/efivars
+/dev/nvme0n1p3  460G   39G  398G   9% /
+tmpfs           7.8G  199M  7.6G   3% /dev/shm
+tmpfs           5.0M     0  5.0M   0% /run/lock
+/dev/nvme0n1p1 1020M  518M  503M  51% /boot/efi
+/dev/nvme0n1p2  4.0G  3.2G  897M  79% /recovery
+tmpfs           7.8G     0  7.8G   0% /run/qemu
+tmpfs           1.6G  292K  1.6G   1% /run/user/1000
+
+12. Command to monitor the cpu/memory usage of processes?
+#monitor cpu/memory usage of processes
+
+top 
+
+
+11:12:19 up  1:30,  1 user,  load average: 0.64, 0.58, 0.60
+Tasks: 345 total,   1 running, 339 sleeping,   3 stopped,   2 zombie
+%Cpu(s):  1.6 us,  0.9 sy,  1.0 ni, 94.6 id,  1.9 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :  15814.0 total,   4463.5 free,   7036.8 used,   6494.5 buff/cache
+MiB Swap:  19909.5 total,  19909.5 free,      0.0 used.   8777.2 avail Mem
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+   2630 epic      17  -3 2082632 174744 124352 S   8.3   1.1   2:25.78 cosmic-comp
+  62127 epic      17  -3 2110840 260356 177776 S   8.0   1.6   0:29.84 cosmic-term
+  12283 epic      32  12 1448.1g 335572 145872 S   7.3   2.1   6:33.62 youtube-music
+     37 root      20   0       0      0      0 S   0.7   0.0   0:04.61 ksoftirqd/3
+    798 root      32  12  146176  45432  15784 S   0.7   0.3   0:17.24 python
+
+
+13. Command to extract the contents from archive.tar.
+ tar -xvf archive.tar
+
+ -x extracts files
+ -v verbose
+ -f .tar filename
